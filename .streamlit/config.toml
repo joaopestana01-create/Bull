@@ -1,0 +1,34 @@
+[theme]
+base = "dark"
+primaryColor = "#FFFFFF"
+backgroundColor = "#000000"
+secondaryBackgroundColor = "#1C1C1E"
+textColor = "#FFFFFF"
+linkColor = "#0A84FF"
+linkUnderline = false
+font = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+headingFont = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+baseRadius = "10px"
+buttonRadius = "10px"
+borderColor = "#2C2C2E"
+showWidgetBorder = false
+dataframeBorderColor = "#2C2C2E"
+dataframeHeaderBackgroundColor = "#000000"
+dataframeHeaderTextColor = "#8E8E93"
+redColor = "#FF453A"
+greenColor = "#30D158"
+blueColor = "#0A84FF"
+grayColor = "#8E8E93"
+yellowColor = "#FFD60A"
+yellowTextColor = "#FFD60A"
+redTextColor = "#FF453A"
+greenTextColor = "#30D158"
+blueTextColor = "#0A84FF"
+grayTextColor = "#8E8E93"
+chartCategoricalColors = ["#FFFFFF", "#C7C7CC", "#8E8E93", "#48484A"]
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

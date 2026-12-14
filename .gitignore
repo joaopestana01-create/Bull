@@ -1,0 +1,34 @@
+# Atenção: no .gitignore, comentários só valem em linhas próprias (um "#" no fim da linha vira parte do nome).
+
+# --- NUNCA publicar: segredos (chaves de API) ---
+.streamlit/secrets.toml
+**/secrets.toml
+.env
+.env.*
+*.key
+*.pem
+
+# --- NUNCA publicar: dados pessoais ---
+# posições, preço médio, % da carteira, data da compra e teses
+rules.json
+# histórico de análises salvas
+dados.json
+# lista de acompanhamento (se um dia existir)
+watchlist*.json
+# respostas e traduções da IA guardadas
+ai_cache.json
+*.bak
+*.tmp
+
+# --- Arquivos do computador (não fazem parte do app) ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
